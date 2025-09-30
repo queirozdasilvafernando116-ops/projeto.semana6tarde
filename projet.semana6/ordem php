@@ -1,0 +1,29 @@
+projeto_pizzaria/
+├─ index.php
+├─ controllers/
+│  ├─ PizzaController.php
+│  ├─ PedidoController.php
+│  └─ UsuarioController.php
+├─ models/
+│  ├─ Pizza.php
+│  ├─ Pedido.php
+│  ├─ ItemPedido.php
+│  └─ Usuario.php
+├─ views/
+│  ├─ layout/
+│  │  ├─ header.php
+│  │  └─ footer.php
+│  ├─ cardapio.php
+│  ├─ carrinho.php
+│  ├─ pedido.php
+│  ├─ confirmacao.php
+│  ├─ login.php
+│  └─ cadastro.php
+├─ config/
+│  └─ db.php
+├─ public/
+│  ├─ css/
+│  │  └─ style.css
+│  └─ imagens/   (coloque aqui imagens de pizza se quiser)
+└─ sql/
+   └─ banco_instala.sql
